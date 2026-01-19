@@ -1,0 +1,16 @@
+# 忽略 Django 本地数据库
+db.sqlite3
+db.sqlite3-journal
+
+# 忽略 Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 忽略虚拟环境
+venv/
+env/
+
+# 忽略 IDE 配置
+.idea/
+.vscode/
